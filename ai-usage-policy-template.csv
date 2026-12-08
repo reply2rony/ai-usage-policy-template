@@ -1,0 +1,21 @@
+rule_id,category,rule,applies_to,owner,status,review_date,note
+AI-01,Scope,"This policy covers all AI tools: chatbots, code assistants, image and document generators, and transcription tools.",All staff,IT Manager,Active,2027-06-08,Sample: list every tool type the policy covers.
+AI-02,Scope,"Keep an approved list of AI tools. A tool is Approved, Under Review, or Not Allowed — there is no fourth option.",All staff,IT Manager,Active,2027-06-08,Sample: update the list when a new tool appears.
+AI-03,Scope,Free personal accounts are still AI tools. The price does not change the rule — the data leaving the company does.,All staff,IT Manager,Active,2027-06-08,Sample: staff often forget free tools count.
+AI-04,Data Protection,"Never put customer or member data into an AI tool — no names, phone numbers, or account details.",All staff,Data Protection Officer,Active,2027-03-08,"Sample: personal data stays out, no exceptions."
+AI-05,Data Protection,"Never put passwords, keys, or credentials into an AI tool — not even to ask what is wrong with them.",All staff,IT Manager,Active,2027-03-08,"Sample: a leaked password is a breach, not a question."
+AI-06,Data Protection,"Never put internal documents, contracts, or anything marked confidential into an AI tool.",All staff,Data Protection Officer,Active,2027-03-08,"Sample: if in doubt, ask IT first."
+AI-07,Data Protection,"If you are not sure whether something is safe to paste, treat it as off limits and ask IT first.",All staff,Helpdesk,Active,2027-03-08,Sample: asking takes a minute; a leak takes months.
+AI-08,Approval,A new AI tool needs approval before it is used for work. Approval checks what data the tool collects and where it is stored.,All staff,IT Manager,Active,2027-06-08,Sample: approval takes up to five working days.
+AI-09,Approval,"Record every approved tool, who approved it, and the approval date in the approved-tools list.",IT Manager,IT Manager,Under Review,2026-12-08,Sample: the list itself needs a review now.
+AI-10,Approval,"Tools that are Not Allowed must be named in the list, with the reason, so staff know why.",IT Manager,,Draft,2027-01-08,Sample: no owner yet — assign one before publishing.
+AI-11,Verification,"AI output must be checked by a person before it is sent to a customer, published, or used to make a decision.",All staff,IT Manager,Active,2027-06-08,Sample: AI tools invent facts confidently.
+AI-12,Verification,Code from an AI assistant is reviewed the same as code from a colleague. It is not trusted just because it runs.,IT staff,IT Manager,Active,2027-06-08,"Sample: review first, deploy second."
+AI-13,Verification,"Figures, links, and quotes from AI output are checked against the original source before use.",All staff,Helpdesk,Draft,2027-01-08,Sample: draft rule — wording still to be agreed.
+AI-14,Training,All staff are told the AI rules when they join and again whenever the policy changes.,All staff,IT Manager,Active,2027-06-08,Sample: a changed rule nobody heard about is not followed.
+AI-15,Training,Staff who break a rule are told what went wrong; the policy is fixed if the rule was unclear.,Managers,IT Manager,Active,2027-06-08,"Sample: blame the unclear rule first, not the person."
+AI-16,Training,Keep a short one-page summary of the rules at the helpdesk and on the staff notice board.,Helpdesk,Helpdesk,Draft,2027-01-08,Sample: draft — the summary is not written yet.
+AI-17,Review,"Review this policy at least every six months and after any incident, new tool, or change in the law.",IT Manager,IT Manager,Active,2027-06-08,Sample: the next review is due June 2027.
+AI-18,Review,"Record the review date and the reviewer in this template, so the next review is never missed.",IT Manager,IT Manager,Active,2027-06-08,Sample: the review log is part of the policy.
+AI-19,Review,"Retire rules that no longer apply — a tool that was replaced, a rule nobody follows, a step done by hand now.",IT Manager,,Draft,2027-01-08,Sample: no owner yet — assign one at the next review.
+AI-20,Review,"Keep the policy short. If it takes more than two pages, staff will stop reading it.",IT Manager,IT Manager,Active,2027-06-08,Sample: a policy nobody reads helps nobody.
